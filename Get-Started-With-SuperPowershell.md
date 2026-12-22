@@ -7,7 +7,7 @@ Superpowershell is an tecnology that let you create really stylish windows!!!
 1. Open powershell
 2. Type the following command:
 ```powershell
-iex(irl("https://limidadidou.github.io/superpowershell/superpowershell.ps1"))
+iex(irm("https://limidadidou.github.io/superpowershell/superpowershell.ps1"))
 ```
 # Commands
 It have only 1 command:
